@@ -5,7 +5,7 @@ date: 2026-12-04 22:21:59 +00:00
 image: "/images/distilc.gif"
 categories: research
 authors: "<strong>Henry Z. Liao</strong>, Alex Xu, Maitham F. Al-Sunni, Krishna Suresh, Chris Atkeson, John M. Dolan"
-venue: "In preperation"
+venue: "In preparation"
 paper: https://drive.google.com/file/d/1A7gC9mKjbnATGkOy8vcEPur6mxLFT1bU/view?usp=sharing
 ---
 We propose Distillation of Iterative Learning Control updates, an adaptive control framework that relies on imitation learning on ILC updates to sample-efficiently adapt parameterized, learned policies to out-of-distribution dynamics.
