@@ -15,7 +15,7 @@
 # Indentation matters in YAML: use spaces (not tabs), and line new entries up with the ones above.
 
 - name: Bookshelf
-  blurb: Books and papers for new roboticists.
+  blurb: Some fundamental books and papers.
   items:
     - title: "Reinforcement Learning: An Introduction"
       author: Richard S. Sutton & Andrew G. Barto
