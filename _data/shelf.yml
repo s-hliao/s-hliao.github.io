@@ -3,11 +3,12 @@
 # Each shelf:
 #   name:     the section header
 #   blurb:    (optional) one line under the header
-#   items:    the cards, shown 4 per row
+#   items:    the cards, shown 3 per row
 #
 # Each item (card):
 #   title:    (required) the bold first line
-#   subtitle: (optional) the grey second line, e.g. a category
+#   author:   (optional) the line under the title, e.g. the authors
+#   subtitle: (optional) the grey last line, e.g. a category
 #   url:      (optional) where the card links; opens in a new tab
 #
 # A shelf with no items, or one that is commented out, is hidden.
@@ -16,35 +17,49 @@
 - name: Bookshelf
   blurb: Books and papers for new roboticists.
   items:
-    - title: "Reinforcement Learning: An Introduction (Sutton & Barto)"
+    - title: "Reinforcement Learning: An Introduction"
+      author: Richard S. Sutton & Andrew G. Barto
       subtitle: Learning
       url: http://incompleteideas.net/book/the-book-2nd.html
 
-    - title: "Modern Robotics (Lynch & Park)"
+    - title: "Modern Robotics"
+      author: Kevin M. Lynch & Frank C. Park
       subtitle: Kinematics & Dynamics
       url: https://hades.mech.northwestern.edu/index.php/Modern_Robotics
 
-    - title: "Convex Optimization (Boyd & Vandenberghe)"
+    - title: "Convex Optimization"
+      author: Stephen Boyd & Lieven Vandenberghe
       subtitle: Mathematics
       url: https://web.stanford.edu/~boyd/cvxbook/
 
-    # Template for a new entry: copy these three lines, remove the leading "# ", and fill them in.
-    # - title: "Title (Authors)"
+    # Template for a new entry: copy these four lines, remove the leading "# ", and fill them in.
+    # - title: "Title"
+    #   author: Author One & Author Two
     #   subtitle: Category
     #   url: https://link-to-the-book-or-paper
 
 # Recipes shelf: hidden for now. To show it, remove the leading "# " from the lines below and add items.
-# - name: Recipes
-#   # blurb: One line about this list.
-#   items:
-#     - title: "Recipe name"
-#       subtitle: Category
-#       url: https://link-to-the-recipe
+- name: Recipes
+  # blurb: One line about this list.
+  items:
+    - title: "Chaimisu"
+      author: Neelay Joglekar, Henry Liao, Annabella Macaluso
+      subtitle: Transcendent Italian/Indian fusion dessert.
+      url: https://docs.google.com/document/d/1Lx6EeCtrV4axkVfttKIm5iP5cTYKHUK20rN7Qmdf_DY/edit?usp=sharing
+    - title: "Tiramisu"
+      author: Alison Roman
+      subtitle: The classic Italian dessert.
+      url: https://cooking.nytimes.com/recipes/1018684-classic-tiramisu?eafs_enabled=false
+    - title: "Chicken & Garlic Soup"
+      author: Samin Nosrat
+      subtitle: Liquid warmth.
+      url: https://soupletter.substack.com/p/chicken-and-garlic-soup
 
 # Template for another shelf: copy this block, remove the leading "# ", and fill it in.
-# - name: Shelf name
+# - name: Games
 #   # blurb: One line about this list.
 #   items:
-#     - title: "Title"
+#     - title: "Slay the Spire"
+#       author: Author
 #       subtitle: Category
 #       url: https://link
