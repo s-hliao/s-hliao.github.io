@@ -8,4 +8,4 @@ authors: "<strong>Henry Z. Liao</strong>, Alex Xu, Maitham F. Al-Sunni, Krishna 
 venue: "In preparation"
 paper: https://drive.google.com/file/d/1A7gC9mKjbnATGkOy8vcEPur6mxLFT1bU/view?usp=sharing
 ---
-We propose Distillation of Iterative Learning Control updates, an adaptive control framework that relies on imitation learning on ILC updates to sample-efficiently adapt parameterized, learned policies to out-of-distribution dynamics.
+We propose Distillation of Iterative Learning Control updates, an adaptive control framework that relies on imitation learning on ILC updates to sample-efficiently adapt parameterized, learned feedback policies to out-of-distribution dynamics.
