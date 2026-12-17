@@ -198,6 +198,29 @@
           {% endfor %}
         </table>
 
+        {% for shelf in site.data.shelf %}
+        {% if shelf.items and shelf.items.size > 0 %}
+        <br>
+        <table
+          style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+          <tr>
+            <td style="padding:2.5%;width:100%;vertical-align:middle">
+              <h2>{{ shelf.name }}</h2>
+              {% if shelf.blurb %}<p style="margin:6px 0 0 0;">{{ shelf.blurb }}</p>{% endif %}
+              <div class="shelf">
+                {% for item in shelf.items %}
+                <a class="shelf-item" href="{{ item.url | default: '#' }}" target="_blank" rel="noopener">
+                  <span class="shelf-title">{{ item.title }}</span>
+                  {% if item.subtitle %}<span class="shelf-by">{{ item.subtitle }}</span>{% endif %}
+                </a>
+                {% endfor %}
+              </div>
+            </td>
+          </tr>
+        </table>
+        {% endif %}
+        {% endfor %}
+
         <table
           style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
           <tr>

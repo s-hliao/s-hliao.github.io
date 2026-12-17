@@ -99,6 +99,52 @@ span.highlight {
   background-color: #ffffd0;
 }
 
+/* Library / Recipes shelves: a grid of small clickable title cards */
+.shelf {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+
+@media screen and (max-width: 640px) {
+  .shelf { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media screen and (max-width: 420px) {
+  .shelf { grid-template-columns: repeat(2, 1fr); }
+}
+
+a.shelf-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 8px 10px;
+  border: 1px solid #e3e3e3;
+  border-radius: 6px;
+  background-color: #fafafa;
+  transition: border-color .15s ease-in-out, background-color .15s ease-in-out;
+}
+
+a.shelf-item:hover {
+  border-color: #f09228;
+  background-color: #fff8f0;
+}
+
+.shelf-title {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.shelf-by {
+  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  font-size: 12px;
+  color: #777;
+  margin-top: 2px;
+}
+
 // Settled on moving the import of syntax highlighting to the bottom of the CSS
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 //@import "highlights";
