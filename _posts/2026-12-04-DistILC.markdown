@@ -4,7 +4,7 @@ title: "DistILC: Fast Adaptation via Iterative Single-Step Policy Search"
 date: 2026-12-04 22:21:59 +00:00
 image: "/images/distilc.gif"
 categories: research
-authors: "<strong>Henry Z. Liao</strong>, Haoozu Xu, Maitham F. Al-Sunni, Krishna Suresh, Chris Atkeson, John M. Dolan"
+authors: "<strong>Henry Z. Liao</strong>, Haozu Xu, Maitham F. Al-Sunni, Krishna Suresh, Chris Atkeson, John M. Dolan"
 venue: "In preparation"
 paper: https://drive.google.com/file/d/1A7gC9mKjbnATGkOy8vcEPur6mxLFT1bU/view?usp=sharing
 ---
