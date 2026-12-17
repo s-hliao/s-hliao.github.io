@@ -14,6 +14,23 @@
 # A shelf with no items, or one that is commented out, is hidden.
 # Indentation matters in YAML: use spaces (not tabs), and line new entries up with the ones above.
 
+# Recipes shelf: hidden for now. To show it, remove the leading "# " from the lines below and add items.
+- name: Recipes
+  # blurb: One line about this list.
+  items:
+    - title: "Chaimisu"
+      author: Neelay Joglekar, Henry Liao, Annabella Macaluso
+      subtitle: Transcendent Italian/Indian fusion dessert.
+      url: https://docs.google.com/document/d/1Lx6EeCtrV4axkVfttKIm5iP5cTYKHUK20rN7Qmdf_DY/edit?usp=sharing
+    - title: "Tiramisu"
+      author: Alison Roman
+      subtitle: The classic Italian dessert.
+      url: https://cooking.nytimes.com/recipes/1018684-classic-tiramisu?eafs_enabled=false
+    - title: "Chicken & Garlic Soup"
+      author: Samin Nosrat
+      subtitle: One soup you need to know how to make.
+      url: https://soupletter.substack.com/p/chicken-and-garlic-soup
+
 - name: Bookshelf
   blurb: Some fundamental books and papers I wish I'd known about earlier.
   items:
@@ -38,22 +55,7 @@
     #   subtitle: Category
     #   url: https://link-to-the-book-or-paper
 
-# Recipes shelf: hidden for now. To show it, remove the leading "# " from the lines below and add items.
-- name: Recipes
-  # blurb: One line about this list.
-  items:
-    - title: "Chaimisu"
-      author: Neelay Joglekar, Henry Liao, Annabella Macaluso
-      subtitle: Transcendent Italian/Indian fusion dessert.
-      url: https://docs.google.com/document/d/1Lx6EeCtrV4axkVfttKIm5iP5cTYKHUK20rN7Qmdf_DY/edit?usp=sharing
-    - title: "Tiramisu"
-      author: Alison Roman
-      subtitle: The classic Italian dessert.
-      url: https://cooking.nytimes.com/recipes/1018684-classic-tiramisu?eafs_enabled=false
-    - title: "Chicken & Garlic Soup"
-      author: Samin Nosrat
-      subtitle: One soup you need to know how to make.
-      url: https://soupletter.substack.com/p/chicken-and-garlic-soup
+
 
 # Template for another shelf: copy this block, remove the leading "# ", and fill it in.
 # - name: Games
