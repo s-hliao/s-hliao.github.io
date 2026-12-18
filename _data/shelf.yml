@@ -33,7 +33,7 @@
 
 
 - name: Bookshelf
-  blurb: Some fundamental books and papers I wish I'd known about earlier.
+  blurb: Some fundamental books and papers for new roboticists doing similar work.
   items:
     - title: "Reinforcement Learning: An Introduction"
       author: Richard S. Sutton & Andrew G. Barto
